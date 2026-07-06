@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>HTML & CSS</title>
+    <link rel="stylesheet" href="./indax.css">
+    <style>
+        *{
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            margin: 0;
+        }
+        .nav{
+            background-color: white;
+            color: black;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav h1{
+            margin: 0;
+            font-size: 24px;
+            cursor: pointer;
+
+        }
+        .nav ul{
+            list-style-type: none;
+            display: flex;
+        }
+        .nav ul li{
+            margin: 0 15px;
+            cursor: pointer;
+        }
+
+        /* hero  section  */
+        .hero{
+            background-image: url(https://images.unsplash.com/photo-1584949091598-c31daaaa4aa9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29kaW5nJTIwYmFja2dyb3VuZCUyMGJsYWNrfGVufDB8fDB8fHww);
+            background-size: cover;
+
+            display: flex;
+            height: 500px;
+            background-position: center;
+            color: white;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero h2{
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        .hero-btn{
+            display: flex;
+            gap: 15px;
+        }
+        .hero-btn button{
+            padding: 10px 20px;
+            border: none;
+            background-color: blue;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 10px;
+
+
+
+        }
+        .card-section{
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            padding: 60px 20px;
+            background-color: whitesmoke;
+        }
+        .card{
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            width: 300px;
+            height: 300px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+
+        }
+        .card img{
+            width: 100px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .card h3{
+            margin: 15px 0 10px;
+        }
+        .card p{
+            font-size: 10px;
+            color: gray;
+        }
+        .footer{
+            background-color: white;
+            color: black;
+            text-align: center;
+            padding: 15px;
+
+        }
+
+
+
+    
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <h1>Mysite</h1>
+        <div>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h2>Welcome to our site</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+        Quasi blanditiis dolore libero nulla? Molestias quasi quos facilis
+        voluptates sequi laborum?</p>
+        <div class="hero-btn">
+            <button>LEARN More</button>
+            <button>Contact</button>
+        </div>
+
+
+    </div>
+
+    <div class="card-section">
+        <div class="card"> <br>
+            <img src="https://images.unsplash.com/photo-1739611216842-05e54af86ec7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw0fHx8ZW58MHx8fHx8" alt="images1">
+            <h3>Crad one</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore atque est iure quos 
+            sapiente nulla quis. Rem consectetur provident illum!</p>
+
+        </div>
+        <div class="card"> <br>
+            <img src="https://images.unsplash.com/photo-1782718574077-f64455063149?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMnx8fGVufDB8fHx8fA%3D%3D" alt="images1">
+            <h3>Crad two</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore atque est iure quos 
+            sapiente nulla quis. Rem consectetur provident illum!</p>
+
+        </div>
+        <div class="card"> <br>
+            <img src="https://images.unsplash.com/photo-1782397161807-9bab207b6d00?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyNHx8fGVufDB8fHx8fA%3D%3D" alt="images1">
+            <h3>Crad three</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore atque est iure quos 
+            sapiente nulla quis. Rem consectetur provident illum!</p>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2025 Mysite. All Rights.
+
+    </div>
+
+
+</body>
+</html>
